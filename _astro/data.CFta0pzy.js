@@ -1,0 +1,1 @@
+var e;function t(){return e??=fetch(`/library.json`).then(e=>{if(!e.ok)throw Error(`library: ${e.status}`);return e.json()}).catch(t=>{throw e=void 0,t})}export{t};
